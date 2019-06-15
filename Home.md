@@ -1,0 +1,1 @@
+Welcome to the SatisfactoryModLoader wiki! Here you can view guides on how to create mods using SML. First, make sure you installed the development version of SML with the instructions in the [readme.](https://github.com/satisfactorymodding/SatisfactoryModLoader) Then, feel free to view the basic and advanced modding guides listed below.
