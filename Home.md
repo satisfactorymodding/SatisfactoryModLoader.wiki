@@ -2,6 +2,7 @@ Welcome to the SatisfactoryModLoader wiki! Here you can view guides on how to cr
 
 Basic guides:  
 [How SML loads mods](https://github.com/satisfactorymodding/SatisfactoryModLoader/wiki/How-SML-loads-mods)
+[Configs](https://github.com/satisfactorymodding/SatisfactoryModLoader/wiki/Configs)
 
 Advanced guides:  
 [Installing SML for development use by Kirthos](https://ficsit.app/guide/9ZYFESKroqiQgw) 
