@@ -6,3 +6,5 @@ Basic guides:
 
 Advanced guides:  
 [Installing SML for development use by Kirthos](https://ficsit.app/guide/9ZYFESKroqiQgw) 
+
+You can also check out the [FAQ](https://github.com/satisfactorymodding/SatisfactoryModLoader/wiki/FAQ) which has has some important information and troubleshooting tips.
