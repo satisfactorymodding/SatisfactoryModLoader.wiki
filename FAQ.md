@@ -13,3 +13,9 @@ Go to the place where you installed SML, and open the file `SatisfactoryModLoade
 
 ### How do I delete SML?
 Just remove the `xinput1_3.dll` file from the Win64 folder and no mods should get loaded. If you want to delete all the mod files too, delete the `mods` and `coremods` folders, delete the files `SatisfactoryModLoader.cfg`, `SatisfactoryModLoader.log`, and delete everything in the paks folder except `FactoryGame-WindowsNoEditor.pak` and `FactoryGame-WindowsNoEditor.sig`. Alternatively you can just reinstall satisfactory to make it easier on yourself :D
+
+### What the hell is SID_p.pak ?????
+It's short for Satisfactory Item Dictionary, a mod that some other mods need. Get it from here: https://ficsit.app/mod/CkUs5KM9ShwVfr.
+
+### Do mods work in multiplayer?
+Some of them do. Only the host needs SML installed, but everyone needs the mods installed. You may get crashes because multiplayer isn't fully supported yet.
